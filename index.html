@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05071c" />
+    <title>Neon Drift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <div class="atmosphere" aria-hidden="true"></div>
+      <header class="hud">
+        <div class="brand"><span class="brand-mark">✦</span> NEON DRIFT</div>
+        <div class="stats" aria-live="polite">
+          <div><span>SCORE</span><strong id="score">0000</strong></div>
+          <div><span>BEST</span><strong id="best">0000</strong></div>
+        </div>
+      </header>
+
+      <section class="playfield" aria-label="Neon Drift game">
+        <canvas id="game" width="900" height="560" aria-label="Move the ship to avoid asteroids"></canvas>
+        <div class="start-panel" id="startPanel">
+          <p class="eyeline">SURVIVE THE DRIFT</p>
+          <h1>Fly farther.<br />Dodge faster.</h1>
+          <p class="instructions">Use <kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> to steer. Avoid every asteroid.</p>
+          <button id="startButton" type="button">Launch run <span>↗</span></button>
+        </div>
+        <div class="game-over" id="gameOver" hidden>
+          <p class="eyeline">RUN COMPLETE</p>
+          <h2>Signal lost</h2>
+          <p id="finalScore">Score: 0000</p>
+          <button id="restartButton" type="button">Drift again <span>↗</span></button>
+        </div>
+      </section>
+
+      <footer>
+        <p>Steer with keyboard, or drag anywhere on the playfield.</p>
+        <p class="status"><i></i> SYSTEMS NOMINAL</p>
+      </footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
